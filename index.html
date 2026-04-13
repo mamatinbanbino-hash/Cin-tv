@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CinéStream HD - NDIAYE ADAMA TECHN</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+</head>
+<body>
+    <header>
+        <h1>CINÉ<span>STREAM</span></h1>
+        <input type="text" id="search" placeholder="Rechercher un film en HD...">
+    </header>
+
+    <main id="movie-grid">
+        </main>
+
+    <div id="player-modal" class="hidden">
+        <button onclick="closePlayer()">Fermer</button>
+        <div id="video-container"></div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
