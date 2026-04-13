@@ -1,0 +1,46 @@
+body {
+    background: #0a0a0b;
+    color: white;
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+}
+
+header {
+    padding: 20px;
+    text-align: center;
+    background: #121214;
+    border-bottom: 2px solid #8a2be2;
+}
+
+h1 span { color: #8a2be2; }
+
+#search {
+    width: 80%;
+    padding: 12px;
+    border-radius: 25px;
+    border: none;
+    background: #1e1e21;
+    color: white;
+    margin-top: 15px;
+}
+
+#movie-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.movie-card {
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.movie-card:hover { transform: scale(1.05); }
+
+.movie-card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.hidden { display: none; }
